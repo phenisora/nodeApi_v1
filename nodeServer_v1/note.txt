@@ -1,0 +1,10 @@
+creation projet node
+1- commande  npm init : pour y aller etape par etape 
+2- ensuite npm install -g nodemon
+3- enfin npm install --save-dev nodemon
+npm init -y : quand on veut pas y aller etape par etape
+une API Rest c'est une API qui accepte des requetes http
+
+node --watch server : pour que le serveur observe en direct nos modifications
+nodemon : 
+script pour faciliter le demarrage de notre serveur on met dans package.json au niveau de script on ajoute : "start" : "node --watch server.js"
